@@ -65,8 +65,8 @@ function renderList(key, entries, createEntry) {
 renderList('news', profile.news, entry => {
   const article = textElement('article', '', 'entry news-entry');
   const metadata = textElement('div', '', 'news-meta');
-  if (entry.date) {
-    const date = textElement('time', entry.dateLabel || entry.date);
+  if (entry.date || entry.dateLabel) {
+    const date = textElement(entry.date ? 'time' : 'span', entry.dateLabel || entry.date, 'news-date-label');
     if (/^\d{4}-\d{2}-\d{2}$/.test(entry.date)) {
       date.dateTime = entry.date;
       const parsed = new Date(`${entry.date}T00:00:00`);
@@ -114,7 +114,12 @@ renderList('publications', profile.publications, entry => {
     metadata.append(date);
   } else if (entry.year) metadata.append(document.createTextNode(entry.year));
   if (entry.publisher) metadata.append(document.createTextNode(`${metadata.childNodes.length ? ' · ' : ''}${entry.publisher}`));
+  if (entry.status) {
+    if (metadata.childNodes.length) metadata.append(document.createTextNode(' · '));
+    metadata.append(textElement('span', entry.status, 'publication-status'));
+  }
   if (metadata.childNodes.length) article.append(metadata);
+  if (entry.description) article.append(textElement('p', entry.description));
   const links = textElement('div', '', 'entry-links');
   (entry.links || []).forEach(item => {
     const link = externalLink(`${item.label} ↗`, item.url);

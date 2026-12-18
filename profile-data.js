@@ -12,26 +12,32 @@ window.profileData = {
   cvFilename: 'CV.pdf',
   interests: [
     {
-      id: 'vision',
-      title: '컴퓨터 비전 · 딥러닝',
-      description: '시각 데이터를 이해하는 딥러닝 모델을 연구합니다. 이미지의 특징과 구조를 학습하는 방법, 모델 구조의 설계, 다양한 요구에 맞춘 효율적인 추론에 관심이 있습니다.',
-      tags: ['Computer Vision', 'Deep Learning', 'Vision Transformer']
-    },
-    {
       id: 'agents',
-      title: 'Agentic LLM',
-      description: '언어 모델의 추론, 계획, 도구 사용을 연결해 복잡한 작업을 수행하는 에이전트를 연구합니다. 여러 역할을 가진 에이전트의 협업과 작업 흐름의 설계에 관심이 있습니다.',
-      tags: ['Large Language Models', 'AI Agents', 'Workflow Automation']
+      title: 'LLM Agents',
+      description: '언어 모델의 추론·계획·도구 사용을 연결해 복잡한 연구 작업을 수행하는 에이전트를 연구합니다. 다중 에이전트의 역할 분담과 작업 특성에 맞는 워크플로 설계에 관심이 있습니다.',
+      tags: ['LLM Agents', 'Multi-Agent Systems', 'Agentic Workflows']
     },
     {
-      id: 'systems',
-      title: '지능형 시스템',
-      description: '개별 AI 모델을 실제 문제를 해결하는 시스템으로 연결하는 방법을 탐구합니다. 디지털 트윈과 작업 자동화 등 다양한 환경에서 모델과 데이터, 실행 과정을 함께 설계하는 데 관심이 있습니다.',
-      tags: ['Intelligent Systems', 'Digital Twins', 'Applied AI']
+      id: 'healthcare',
+      title: 'Healthcare AI',
+      description: '의료·헬스케어 연구를 지원하는 AI 시스템을 연구합니다. 코호트 연구 등에서 연구 질문을 연구 설계와 분석 실행으로 연결하는 과정에 LLM 에이전트를 활용하는 방법을 탐구합니다.',
+      tags: ['Healthcare AI', 'Cohort Studies', 'Research Automation']
+    },
+    {
+      id: 'privacy',
+      title: 'Privacy-Aware AI',
+      description: '민감한 데이터를 다루는 환경에서 AI 에이전트가 필요한 정보를 적절히 활용하는 방법에 관심이 있습니다. 데이터 접근 범위와 모델의 역할을 함께 고려하는 워크플로 설계를 탐구합니다.',
+      tags: ['Data Privacy', 'Role-Aware Workflows', 'Local LLMs']
     }
   ],
   // news: [{ date: 'YYYY-MM-DD', title: '소식 제목', description: '짧은 내용', url: 'https://...' }]
   news: [
+    {
+      dateLabel: 'Accepted',
+      category: '논문',
+      title: 'AAAI Workshop W3PHIAI-27 논문 채택',
+      description: 'Task-Aware Agentic Workflows for Privacy-Sensitive Cohort Study Automation'
+    },
     {
       date: '2026-06-08',
       category: '특허',
@@ -80,6 +86,15 @@ window.profileData = {
   ],
   // 논문별 권·호·논문 번호·발행일·출판사와 원문 링크를 추가할 수 있습니다.
   publications: [
+    {
+      title: 'Task-Aware Agentic Workflows for Privacy-Sensitive Cohort Study Automation',
+      venue: 'AAAI Workshop W3PHIAI-27',
+      status: 'Accepted',
+      description: '민감한 의료 데이터를 다루는 코호트 연구를 지원하는 과제 지향적 LLM 에이전트 워크플로를 연구했습니다.',
+      links: [
+        { label: '연구 데모', url: 'https://minseoyang.github.io/pravastatin-cohort-demo/#/intro' }
+      ]
+    },
     {
       title: 'A Novel Convolutional Vision Transformer Network for Effective Level-of-Detail Awareness in Digital Twins',
       authors: ['Min-Seo Yang', 'Ji-Wan Kim', 'Hyun-Suk Lee'],
