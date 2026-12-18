@@ -119,7 +119,27 @@ renderList('publications', profile.publications, entry => {
     metadata.append(textElement('span', entry.status, 'publication-status'));
   }
   if (metadata.childNodes.length) article.append(metadata);
-  if (entry.description) article.append(textElement('p', entry.description));
+  if (entry.description) article.append(textElement('p', entry.description, 'publication-summary'));
+  if (entry.figure?.src) {
+    const figureUrl = validUrl(entry.figure.src);
+    if (figureUrl) {
+      const figure = textElement('figure', '', 'publication-figure');
+      const figureLink = externalLink('', figureUrl);
+      figureLink.className = 'publication-figure-link';
+      figureLink.setAttribute('aria-label', `${entry.figure.caption || entry.title} 그림 크게 보기 (새 탭)`);
+      const image = document.createElement('img');
+      image.src = figureUrl;
+      image.alt = entry.figure.alt || `${entry.title} 연구 구조`;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      if (entry.figure.width) image.width = entry.figure.width;
+      if (entry.figure.height) image.height = entry.figure.height;
+      figureLink.append(image);
+      figure.append(figureLink);
+      if (entry.figure.caption) figure.append(textElement('figcaption', entry.figure.caption));
+      article.append(figure);
+    }
+  }
   const links = textElement('div', '', 'entry-links');
   (entry.links || []).forEach(item => {
     const link = externalLink(`${item.label} ↗`, item.url);

@@ -92,7 +92,14 @@ window.profileData = {
       ownAuthorName: 'Min-Seo Yang',
       venue: 'AAAI Workshop W3PHIAI-27',
       status: 'Accepted',
-      description: '민감한 의료 데이터를 다루는 코호트 연구를 지원하는 과제 지향적 LLM 에이전트 워크플로를 연구했습니다.',
+      description: '의료 데이터를 로컬에 유지하면서 코호트 연구의 설계·전처리·분석을 연결하는 LLM 에이전트 워크플로를 연구합니다. 계획·코드 생성·오류 수정 에이전트가 협력하는 로컬 및 하이브리드 실행 구조를 설계했습니다.',
+      figure: {
+        src: 'cohort-agentic-workflow.png',
+        alt: '코호트 연구의 전처리와 분석 단계에서 계획, 코드 생성, 오류 수정 에이전트가 협력하는 로컬 및 하이브리드 워크플로',
+        caption: '코호트 연구 자동화를 위한 로컬·하이브리드 에이전트 워크플로',
+        width: 1800,
+        height: 863
+      },
       links: [
         { label: '연구 데모', url: 'https://minseoyang.github.io/pravastatin-cohort-demo/#/intro' }
       ]
@@ -108,6 +115,14 @@ window.profileData = {
       issue: '19',
       articleNumber: '3942',
       publisher: 'MDPI',
+      description: '디지털 트윈에 필요한 세부 수준(LoD)에 맞춰 이미지를 계층적으로 인식하는 LCvT 모델을 제안합니다. 공유 CvT 백본과 LoD별 분기에서 중요한 패치를 정교하게 분석하고, 조기 종료로 불필요한 연산을 줄입니다.',
+      figure: {
+        src: 'lcvt-architecture.png',
+        alt: '공유 CvT 백본의 세 단계와 LoD별 분기에서 패치 선택 및 분할을 수행하는 LCvT 네트워크 구조',
+        caption: '공유 CvT 백본과 LoD별 분기로 구성한 LCvT 아키텍처',
+        width: 1800,
+        height: 1013
+      },
       links: [
         { label: '원문 보기', url: 'https://www.mdpi.com/2079-9292/14/19/3942' },
         { label: 'DOI', url: 'https://doi.org/10.3390/electronics14193942' }
