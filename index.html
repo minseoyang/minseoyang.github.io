@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#162331">
+  <meta name="description" content="양민서 (Yang Min-Seo) — 세종대학교 MAIN lab의 AI Researcher. 컴퓨터 비전과 Agentic LLM을 중심으로 인공지능 모델과 시스템을 연구합니다.">
+  <title>양민서 (Yang Min-Seo) — AI Researcher</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="research-workspace.png" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="profile-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="main-nav" aria-label="메인 메뉴" lang="en">
+        <a href="#about" aria-current="location">Introduction</a>
+        <a href="#publications">Research</a>
+        <a href="#news">News</a>
+        <a href="#background">Education</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="profile-name">
+        <div class="hero-background" aria-hidden="true"><img src="research-workspace.png" alt="" fetchpriority="high"><div></div></div>
+        <div class="hero-content">
+          <figure class="hero-portrait">
+            <img id="profile-photo" src="yang-min-seo.png" alt="양민서 프로필 사진" fetchpriority="high" width="1060" height="1484">
+            <div class="photo-placeholder" id="photo-placeholder" role="img" aria-label="프로필 사진 준비 중" hidden><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="28" r="13"/><path d="M15 69v-6a25 25 0 0 1 50 0v6"/></svg><span>프로필 사진</span><small>사진 준비 중</small></div>
+          </figure>
+          <div class="profile-identity">
+            <h1 id="profile-name"><span id="profile-name-en" lang="en">Yang Min-Seo</span></h1>
+            <p class="name-ko" data-profile-name lang="ko">양민서</p>
+            <p class="profile-role" id="profile-role" lang="en">AI Researcher</p>
+          </div>
+          <div class="profile-actions" aria-label="이력서 및 연락 링크">
+            <a class="button button-secondary" id="cv-download" hidden download="CV.pdf">CV 다운로드 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m-4-4 4 4 4-4M3 14v3h14v-3"/></svg></a>
+          <button class="button button-secondary cv-pending" id="cv-pending" type="button" disabled>CV 준비 중 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m-4-4 4 4 4-4M3 14v3h14v-3"/></svg></button>
+          <a class="button button-secondary github-link" href="https://github.com/minseoyang" target="_blank" rel="noopener noreferrer" aria-label="GitHub 새 탭에서 열기">GitHub <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+            <a class="button button-secondary" id="email-link" href="mailto:msyang@sju.ac.kr" aria-label="msyang@sju.ac.kr로 이메일 보내기">eMail <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2"/><path d="m3 5 7 5 7-5"/></svg></a>
+          </div>
+        </div>
+      </section>
+      <section class="profile-intro" id="about" aria-labelledby="about-title" tabindex="-1">
+        <div class="section-emblem" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3C20 10 20 12 16 16C12 12 12 10 16 3ZM29 16C22 20 20 20 16 16C20 12 22 12 29 16ZM16 29C12 22 12 20 16 16C20 20 20 22 16 29ZM3 16C10 12 12 12 16 16C12 20 10 20 3 16Z" fill="currentColor"/></svg></div>
+        <h2 id="about-title" lang="en">Introduction</h2>
+        <p class="about-copy">세종대학교 MAIN lab에서 인공지능 모델과 시스템을 연구합니다.<br>컴퓨터 비전과 Agentic LLM을 중심으로,<br class="desktop-break"> 데이터 이해와 추론을 실제 문제 해결로 연결하는 방법을 탐구합니다.</p>
+        <dl class="profile-summary">
+          <div><dt>연구 소속</dt><dd>세종대학교 · MAIN lab<span class="summary-detail">MAchine Intelligence and Networking</span></dd></div>
+          <div><dt>석사 전공</dt><dd>세종대학교 AI로봇학과</dd></div>
+          <div><dt>주요 기술</dt><dd>Python · PyTorch · C</dd></div>
+        </dl>
+      </section>
+      <section class="focus-strip" id="focus" aria-labelledby="focus-title" tabindex="-1">
+        <div class="focus-label"><span class="eyebrow" id="focus-title">RESEARCH FOCUS</span><span>연구 · 기술 관심 분야</span></div>
+        <div class="focus-items">
+          <button type="button" class="focus-item" data-interest="vision" aria-label="컴퓨터 비전 및 딥러닝 상세 보기"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3v5m0 12v5M3 14h5m12 0h5M6.2 6.2l3.6 3.6m8.4 8.4 3.6 3.6M6.2 21.8l3.6-3.6m8.4-8.4 3.6-3.6"/><circle cx="14" cy="14" r="5"/></svg><span>컴퓨터 비전 · 딥러닝</span><span class="focus-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="focus-item" data-interest="agents" aria-label="Agentic LLM 상세 보기"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 21V7m0 14h18M8 17l5-5 4 2 6-9"/><circle cx="13" cy="12" r="1.4"/><circle cx="17" cy="14" r="1.4"/></svg><span>Agentic LLM</span><span class="focus-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="focus-item" data-interest="systems" aria-label="지능형 시스템 상세 보기"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="9" r="4"/><path d="M6 24v-3a8 8 0 0 1 16 0v3M3 13l-1 1 1 1m22-2 1 1-1 1"/></svg><span>지능형 시스템</span><span class="focus-arrow" aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+      <div class="resume-sections">
+        <section class="resume-section" id="publications" aria-labelledby="publications-title" tabindex="-1">
+          <div class="section-heading"><span class="section-number" aria-hidden="true">01</span><h2 id="publications-title" lang="en">Research</h2></div>
+          <div class="section-body research-body">
+            <section class="research-group" aria-labelledby="publication-group-title">
+              <h3 class="research-group-title" id="publication-group-title" lang="en">Publication</h3>
+              <div class="entry-list" id="publications-list"></div>
+              <div class="empty-state" id="publications-empty"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M7 3h10l5 5v17H7zM17 3v6h5M11 13h7m-7 4h7m-7 4h4"/></svg><div><p>논문 목록을 준비하고 있습니다.</p><span>논문 정보와 원문 링크를 추후 업데이트합니다.</span></div></div>
+            </section>
+            <section class="research-group" aria-labelledby="patent-group-title">
+              <h3 class="research-group-title" id="patent-group-title" lang="en">Patent</h3>
+              <div class="entry-list" id="patents-list"></div>
+            </section>
+            <section class="research-group" aria-labelledby="project-group-title">
+              <h3 class="research-group-title" id="project-group-title" lang="en">Project</h3>
+              <div class="entry-list" id="research-projects-list"></div>
+            </section>
+          </div>
+        </section>
+        <section class="resume-section" id="news" aria-labelledby="news-title" tabindex="-1">
+          <div class="section-heading"><span class="section-number" aria-hidden="true">02</span><h2 id="news-title" lang="en">News</h2></div>
+          <div class="section-body"><div class="entry-list" id="news-list"></div><div class="empty-state" id="news-empty"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="6" width="18" height="18" rx="2"/><path d="M9 3v6m10-6v6M5 12h18m-13 5h3m4 0h3"/></svg><div><p>새로운 소식을 이곳에 기록합니다.</p><span>연구 진행과 학술 활동을 차례로 공유할 예정입니다.</span></div></div></div>
+        </section>
+        <section class="resume-section background-section" id="background" aria-labelledby="background-title" tabindex="-1">
+          <div class="section-heading"><span class="section-number" aria-hidden="true">03</span><h2 id="background-title" lang="en">Education</h2></div>
+          <div class="section-body">
+            <h3 class="subsection-title">학력</h3>
+            <ol class="education-list">
+              <li><span class="degree-label">석사</span><div><h4>세종대학교</h4><p>AI로봇학과</p></div></li>
+              <li><span class="degree-label">학부</span><div><h4>세종대학교</h4><p>지능기전공학부 스마트기기공학전공</p></div></li>
+            </ol>
+            <div class="lab-affiliation"><h3 class="subsection-title">연구 소속</h3><div><h4>MAINlab</h4><p>MAchine Intelligence and Networking (MAIN) lab</p></div></div>
+            <h3 class="subsection-title">기술</h3>
+            <ul class="skill-tags" aria-label="사용 기술"><li>Python</li><li>PyTorch</li><li>C</li></ul>
+            <div id="projects-block" hidden><h3 class="subsection-title">프로젝트</h3><div class="entry-list" id="projects-list"></div></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><span class="eyebrow">연구 · 기술 관심 분야</span><button class="close-button" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div id="dialog-content"></div></dialog>
+</body>
+</html>
