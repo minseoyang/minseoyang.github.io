@@ -88,6 +88,8 @@ window.profileData = {
   publications: [
     {
       title: 'Task-Aware Agentic Workflows for Privacy-Sensitive Cohort Study Automation',
+      authors: ['Min-Seo Yang', 'Ha-Lim Jeon', 'Hyun-Suk Lee'],
+      ownAuthorName: 'Min-Seo Yang',
       venue: 'AAAI Workshop W3PHIAI-27',
       status: 'Accepted',
       description: '민감한 의료 데이터를 다루는 코호트 연구를 지원하는 과제 지향적 LLM 에이전트 워크플로를 연구했습니다.',
